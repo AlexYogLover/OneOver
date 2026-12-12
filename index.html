@@ -153,13 +153,43 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
 <!-- DAILY OVER DATA: the nightly task replaces the JSON in these two blocks only. -->
 <script type="application/json" id="over-data">
 {
-  "date": "2026-12-11",
-  "over": 27,
+  "date": "2026-12-12",
+  "over": 28,
   "balls": [
     {
-      "q": "Sachin Tendulkar made his Test debut as a 16-year-old against Pakistan at the National Stadium, Karachi, facing a fellow debutant in Waqar Younis. In which year?",
-      "hint": "It was the final year of a decade, and India's tour came a few months before he turned 17.",
-      "answer": 1989,
+      "q": "Travis Head turned the 2023 men's World Cup final at Ahmedabad, coming in at 47 for 3 in the chase of 241 and steering Australia to a sixth title. How many did he score?",
+      "hint": "He faced 120 balls and fell with only two runs needed.",
+      "answer": 137,
+      "mode": "abs",
+      "bands": [
+        0,
+        4,
+        10,
+        25,
+        50
+      ],
+      "unit": "runs",
+      "fact": "Head's 137 and Marnus Labuschagne's unbeaten 58 put on 192 for the fourth wicket as Australia beat India by six wickets in front of a vast home crowd. Head had also taken a diving catch to remove Rohit Sharma."
+    },
+    {
+      "q": "Netherlands seamer Frederique Overdijk became the first bowler to take seven wickets in a T20 International, against France at Cartagena in a 2021 Women's T20 World Cup Europe qualifier. How many runs did she concede in her four overs?",
+      "hint": "Two of her four overs were maidens.",
+      "answer": 3,
+      "mode": "abs",
+      "bands": [
+        0,
+        1,
+        3,
+        6,
+        12
+      ],
+      "unit": "runs",
+      "fact": "Overdijk's 7 for 3, six of them bowled, helped dismiss France for 33 and set up a nine-wicket win in August 2021."
+    },
+    {
+      "q": "South Africa returned to Test cricket after more than two decades of isolation against West Indies at Kensington Oval, Bridgetown, with Andrew Hudson scoring a hundred on debut. In which year?",
+      "hint": "It came a few weeks after they reached the semi-finals of their first World Cup.",
+      "answer": 1992,
       "mode": "abs",
       "bands": [
         0,
@@ -170,84 +200,52 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
       ],
       "unit": "",
       "year": true,
-      "fact": "Tendulkar debuted on 15 November 1989, aged 16 years and 205 days, and was bowled by Waqar for 15. The Test was drawn, and he went on to play 200 Tests."
+      "fact": "The one-off Test was played in April 1992. South Africa dominated for four days, but Curtly Ambrose and Courtney Walsh bowled them out for 148 on the final day and West Indies won by 52 runs."
     },
     {
-      "q": "Netherlands were skittled by Sri Lanka at Chittagong in the 2014 World Twenty20 for what was then the lowest total in men's T20 Internationals. How many did they make?",
-      "hint": "They lasted only 10.3 overs, and Sri Lanka knocked the runs off in five.",
-      "answer": 39,
-      "mode": "abs",
+      "q": "Brian Lara retired in 2007 after 131 Tests, holding the records for the two highest Test scores of his era. How many Test runs did he score in his career?",
+      "hint": "He finished just short of 12,000, at an average of almost 53.",
+      "answer": 11953,
+      "mode": "pct",
       "bands": [
-        0,
+        0.5,
         2,
         5,
         10,
         20
       ],
       "unit": "runs",
-      "fact": "Angelo Mathews and Ajantha Mendis took three wickets each as the Dutch were all out for 39 on 24 March 2014, beating Kenya's previous low of 56. Sri Lanka won by nine wickets."
+      "fact": "Lara scored 11,953 Test runs at 52.88 with 34 hundreds, including 375 and 400 not out against England. He was briefly the leading run-scorer in Test history."
     },
     {
-      "q": "Virat Kohli broke Sachin Tendulkar's record with his 50th ODI hundred, against New Zealand in the 2023 men's World Cup semi-final at the Wankhede Stadium. How many did he score?",
-      "hint": "He faced 113 balls before holing out off Tim Southee.",
-      "answer": 117,
+      "q": "Shoaib Akhtar bowled the fastest delivery ever electronically recorded, to Nick Knight in Pakistan's World Cup match against England at Newlands, Cape Town, in February 2003. How fast was it, in km/h?",
+      "hint": "It was the first measured ball to break the 100mph barrier.",
+      "answer": 161.3,
       "mode": "abs",
       "bands": [
         0,
-        4,
-        10,
-        25,
-        50
+        1,
+        3,
+        6,
+        12
       ],
-      "unit": "runs",
-      "fact": "Kohli's 117 and Shreyas Iyer's 105 lifted India to 397 for 4, and Mohammed Shami's seven wickets sealed a 70-run win. Tendulkar watched from the stands as his record of 49 fell."
+      "unit": "km/h",
+      "fact": "The ball clocked 161.3 km/h, or 100.2mph, and Guinness World Records still lists it as the fastest. Knight defended it, and Shoaib finished the over as a maiden."
     },
     {
-      "q": "England were bowled out on the first day of the Sydney Test in January 1887 for their lowest total in Test cricket, a record that still stands, yet went on to win by 13 runs. What did they make?",
-      "hint": "Charlie Turner and J. J. Ferris shared all ten wickets; only George Lohmann reached double figures.",
-      "answer": 45,
+      "q": "Matthew Hayden broke Brian Lara's record for the highest Test score against Zimbabwe at the WACA in Perth in October 2003, a record that lasted only six months. How many did he make?",
+      "hint": "It remains the highest Test score by an opener; he hit 38 fours and 11 sixes.",
+      "answer": 380,
       "mode": "abs",
       "bands": [
         0,
-        2,
         5,
-        10,
-        20
+        15,
+        30,
+        60
       ],
       "unit": "runs",
-      "fact": "England's 45 in 35.3 overs remains their lowest Test innings. They recovered to bowl Australia out for 97 in the fourth innings and win the match by 13 runs."
-    },
-    {
-      "q": "Nat Sciver carried her bat in vain in the 2022 Women's World Cup final at Christchurch, as England fell 71 runs short of Australia's 356 for 5. How many did she make, unbeaten?",
-      "hint": "It came off 121 balls and was her highest international score at the time.",
-      "answer": 148,
-      "mode": "abs",
-      "bands": [
-        0,
-        4,
-        10,
-        25,
-        50
-      ],
-      "unit": "runs",
-      "suffix": "*",
-      "fact": "Sciver's 148 not out was the second-highest score in a women's World Cup final, behind Alyssa Healy's 170 in the same match. England were all out for 285 with her stranded at the other end."
-    },
-    {
-      "q": "Eden Gardens in Calcutta staged its first Test match when India drew with Douglas Jardine's touring England side. In which year was it played?",
-      "hint": "It was the second Test of India's first home series, played in the first week of a new year.",
-      "answer": 1934,
-      "mode": "abs",
-      "bands": [
-        0,
-        2,
-        5,
-        10,
-        20
-      ],
-      "unit": "",
-      "year": true,
-      "fact": "The match ran from 5 to 8 January 1934 and was drawn, with England making 403 and India following on. Dilawar Hussain became the first Indian to score two fifties in a Test."
+      "fact": "Hayden's 380 came off 437 balls as Australia declared on 735 for 6. Lara reclaimed the record with 400 not out against England in April 2004."
     }
   ]
 }
@@ -1063,6 +1061,36 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
     "date": "2026-12-11",
     "q": "Eden Gardens in Calcutta staged its first Test match when India drew with Douglas Jardine's touring England side. In which year was it played?",
     "answer": 1934
+  },
+  {
+    "date": "2026-12-12",
+    "q": "Travis Head turned the 2023 men's World Cup final at Ahmedabad, coming in at 47 for 3 in the chase of 241 and steering Australia to a sixth title. How many did he score?",
+    "answer": 137
+  },
+  {
+    "date": "2026-12-12",
+    "q": "Netherlands seamer Frederique Overdijk became the first bowler to take seven wickets in a T20 International, against France at Cartagena in a 2021 Women's T20 World Cup Europe qualifier. How many runs did she concede in her four overs?",
+    "answer": 3
+  },
+  {
+    "date": "2026-12-12",
+    "q": "South Africa returned to Test cricket after more than two decades of isolation against West Indies at Kensington Oval, Bridgetown, with Andrew Hudson scoring a hundred on debut. In which year?",
+    "answer": 1992
+  },
+  {
+    "date": "2026-12-12",
+    "q": "Brian Lara retired in 2007 after 131 Tests, holding the records for the two highest Test scores of his era. How many Test runs did he score in his career?",
+    "answer": 11953
+  },
+  {
+    "date": "2026-12-12",
+    "q": "Shoaib Akhtar bowled the fastest delivery ever electronically recorded, to Nick Knight in Pakistan's World Cup match against England at Newlands, Cape Town, in February 2003. How fast was it, in km/h?",
+    "answer": 161.3
+  },
+  {
+    "date": "2026-12-12",
+    "q": "Matthew Hayden broke Brian Lara's record for the highest Test score against Zimbabwe at the WACA in Perth in October 2003, a record that lasted only six months. How many did he make?",
+    "answer": 380
   }
 ]
 </script>

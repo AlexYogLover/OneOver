@@ -153,13 +153,28 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
 <!-- DAILY OVER DATA: the nightly task replaces the JSON in these two blocks only. -->
 <script type="application/json" id="over-data">
 {
-  "date": "2026-12-24",
-  "over": 40,
+  "date": "2026-12-25",
+  "over": 41,
   "balls": [
     {
-      "q": "Dale Steyn retired from Test cricket in August 2019 as South Africa's leading wicket-taker in the format. How many Test wickets did he take?",
-      "hint": "He played 93 Tests, with the best strike rate of anyone to take 200 or more.",
-      "answer": 439,
+      "q": "James Anderson retired after the Lord's Test against West Indies in July 2024, having played more Tests than any fast bowler in history. How many Test matches did he play?",
+      "hint": "Only Sachin Tendulkar, with 200, has played more Tests.",
+      "answer": 188,
+      "mode": "abs",
+      "bands": [
+        0,
+        3,
+        8,
+        15,
+        30
+      ],
+      "unit": "Tests",
+      "fact": "Anderson played 188 Tests across 21 years, second only to Tendulkar's 200, and took 704 wickets along the way."
+    },
+    {
+      "q": "England recorded the largest victory by runs in Test history against Australia in the first Test of the 1928-29 Ashes at the Exhibition Ground in Brisbane. What was the winning margin?",
+      "hint": "It's more than 100 runs bigger than any other Test win by runs.",
+      "answer": 675,
       "mode": "abs",
       "bands": [
         0,
@@ -168,28 +183,13 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
         60,
         120
       ],
-      "unit": "wickets",
-      "fact": "Steyn took 439 wickets at a strike rate of 42.3 balls per wicket, and spent 263 weeks at the top of the ICC Test bowling rankings. Injuries pushed him to give up Tests and focus on white-ball cricket."
-    },
-    {
-      "q": "In the sunny summer of 1947, Middlesex's Denis Compton set records that still stand for an English first-class season, including 18 centuries. How many first-class runs did he score that season?",
-      "hint": "He beat Tom Hayward's 1906 record of 3,518 by roughly 300 runs.",
-      "answer": 3816,
-      "mode": "pct",
-      "bands": [
-        0.5,
-        2,
-        5,
-        10,
-        20
-      ],
       "unit": "runs",
-      "fact": "Compton made 3,816 runs and 18 hundreds in 1947, beating Hayward's runs record and Jack Hobbs's 16 centuries from 1925. With far fewer first-class matches played now, both marks look safe."
+      "fact": "England won by 675 runs in Brisbane starting on 30 November 1928, and nearly a century later no side has won a Test by a bigger margin in runs."
     },
     {
-      "q": "Mumbai Indians, captained by Harmanpreet Kaur, beat Delhi Capitals by seven wickets in the final of the first Women's Premier League season. In which year?",
-      "hint": "It came 15 years after the first men's IPL season.",
-      "answer": 2023,
+      "q": "After 211 years as a men-only club, the Marylebone Cricket Club finally voted to admit women as members, clearing the two-thirds majority at the second attempt that year. In which year?",
+      "hint": "An earlier vote in February of the same year won 56% support but fell short.",
+      "answer": 1998,
       "mode": "abs",
       "bands": [
         0,
@@ -200,52 +200,52 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
       ],
       "unit": "",
       "year": true,
-      "fact": "Nat Sciver-Brunt was Player of the Match with an unbeaten 60 as Mumbai chased 132 in the final on 26 March 2023. The WPL's launch was a landmark for professional women's cricket in India."
+      "fact": "In September 1998, 69.8% of voting MCC members backed admitting women, ending a men-only membership that dated back to the club's founding in 1787."
     },
     {
-      "q": "West Indies' Tino Best set the record for the highest Test score by a No. 11 batter, against England at Edgbaston in June 2012. How many did he make?",
-      "hint": "He fell agonisingly short of a hundred, skying a slog to Andrew Strauss.",
-      "answer": 95,
-      "mode": "abs",
-      "bands": [
-        0,
-        2,
-        5,
-        10,
-        20
-      ],
-      "unit": "runs",
-      "fact": "Best made 95 off 112 balls in a last-wicket stand of 143 with Denesh Ramdin, who finished 107 not out. He beat Zaheer Khan's 75 against Bangladesh in 2004 as the best score by a No. 11."
-    },
-    {
-      "q": "England's Mary Duggan, who played from 1949 to 1963, still holds the record for the most wickets in women's Test cricket. How many Test wickets did she take?",
-      "hint": "She played only 17 Tests, so think in terms of four or five wickets a match.",
-      "answer": 77,
-      "mode": "abs",
-      "bands": [
-        0,
-        2,
-        5,
-        10,
-        20
-      ],
-      "unit": "wickets",
-      "fact": "Duggan took 77 wickets in 17 Tests, bowling left-arm pace and later spin. Her 7 for 6 against Australia at St Kilda in 1958 stood as the best figures in women's Tests for 37 years."
-    },
-    {
-      "q": "Mitchell Starc broke Glenn McGrath's record for the most wickets in a single men's ODI World Cup at the 2019 tournament in England and Wales. How many wickets did he take?",
-      "hint": "McGrath's old record from 2007 was 26.",
-      "answer": 27,
+      "q": "Rohit Sharma retired from T20 internationals after India won the 2024 T20 World Cup, having become the first man to reach a landmark number of T20I centuries. How many T20I hundreds did he score?",
+      "hint": "His last one was an unbeaten 121 against Afghanistan in Bengaluru in January 2024.",
+      "answer": 5,
       "mode": "abs",
       "bands": [
         0,
         1,
+        2,
+        3,
+        5
+      ],
+      "unit": "hundreds",
+      "fact": "Rohit's fifth T20I century, 121 not out against Afghanistan in January 2024, made him the first man to five. That game was tied, and so was the first Super Over, before India won the second."
+    },
+    {
+      "q": "Netherlands set the record for the lowest total in women's ODI history against West Indies at Deventer in July 2008. What were they bowled out for?",
+      "hint": "West Indies knocked off the runs for the loss of a single wicket.",
+      "answer": 22,
+      "mode": "abs",
+      "bands": [
+        0,
         3,
         6,
-        12
+        12,
+        25
       ],
-      "unit": "wickets",
-      "fact": "Starc took his 27th wicket in the semi-final defeat to England at Edgbaston. Mohammed Shami came closest at the 2023 World Cup, with 24."
+      "unit": "runs",
+      "fact": "Netherlands were all out for 22 in 23.4 overs, and West Indies won by nine wickets with 276 balls to spare. It is still the lowest total in a women's ODI."
+    },
+    {
+      "q": "Chris Gayle and Marlon Samuels set the record for the highest partnership in men's ODIs for West Indies against Zimbabwe at Canberra in the 2015 World Cup. How many runs did they add?",
+      "hint": "They came together after the second ball of the innings and were parted only by the last ball.",
+      "answer": 372,
+      "mode": "abs",
+      "bands": [
+        0,
+        10,
+        25,
+        50,
+        100
+      ],
+      "unit": "runs",
+      "fact": "Gayle (215, the first World Cup double hundred) and Samuels (133 not out) added 372 for the second wicket. West Indies finished on 372 for 2 and won by 73 runs."
     }
   ]
 }
@@ -1451,6 +1451,36 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
     "date": "2026-12-24",
     "q": "Mitchell Starc broke Glenn McGrath's record for the most wickets in a single men's ODI World Cup at the 2019 tournament in England and Wales. How many wickets did he take?",
     "answer": 27
+  },
+  {
+    "date": "2026-12-25",
+    "q": "James Anderson retired after the Lord's Test against West Indies in July 2024, having played more Tests than any fast bowler in history. How many Test matches did he play?",
+    "answer": 188
+  },
+  {
+    "date": "2026-12-25",
+    "q": "England recorded the largest victory by runs in Test history against Australia in the first Test of the 1928-29 Ashes at the Exhibition Ground in Brisbane. What was the winning margin?",
+    "answer": 675
+  },
+  {
+    "date": "2026-12-25",
+    "q": "After 211 years as a men-only club, the Marylebone Cricket Club finally voted to admit women as members, clearing the two-thirds majority at the second attempt that year. In which year?",
+    "answer": 1998
+  },
+  {
+    "date": "2026-12-25",
+    "q": "Rohit Sharma retired from T20 internationals after India won the 2024 T20 World Cup, having become the first man to reach a landmark number of T20I centuries. How many T20I hundreds did he score?",
+    "answer": 5
+  },
+  {
+    "date": "2026-12-25",
+    "q": "Netherlands set the record for the lowest total in women's ODI history against West Indies at Deventer in July 2008. What were they bowled out for?",
+    "answer": 22
+  },
+  {
+    "date": "2026-12-25",
+    "q": "Chris Gayle and Marlon Samuels set the record for the highest partnership in men's ODIs for West Indies against Zimbabwe at Canberra in the 2015 World Cup. How many runs did they add?",
+    "answer": 372
   }
 ]
 </script>

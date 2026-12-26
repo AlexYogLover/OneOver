@@ -153,28 +153,13 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
 <!-- DAILY OVER DATA: the nightly task replaces the JSON in these two blocks only. -->
 <script type="application/json" id="over-data">
 {
-  "date": "2026-12-25",
-  "over": 41,
+  "date": "2026-12-26",
+  "over": 42,
   "balls": [
     {
-      "q": "James Anderson retired after the Lord's Test against West Indies in July 2024, having played more Tests than any fast bowler in history. How many Test matches did he play?",
-      "hint": "Only Sachin Tendulkar, with 200, has played more Tests.",
-      "answer": 188,
-      "mode": "abs",
-      "bands": [
-        0,
-        3,
-        8,
-        15,
-        30
-      ],
-      "unit": "Tests",
-      "fact": "Anderson played 188 Tests across 21 years, second only to Tendulkar's 200, and took 704 wickets along the way."
-    },
-    {
-      "q": "England recorded the largest victory by runs in Test history against Australia in the first Test of the 1928-29 Ashes at the Exhibition Ground in Brisbane. What was the winning margin?",
-      "hint": "It's more than 100 runs bigger than any other Test win by runs.",
-      "answer": 675,
+      "q": "Ben Stokes hit 11 sixes and put on 399 for the sixth wicket with Jonny Bairstow in the second Test against South Africa at Newlands, Cape Town, in January 2016. How many did Stokes make?",
+      "hint": "He reached 250 in just 196 balls, the fastest Test 250 on record.",
+      "answer": 258,
       "mode": "abs",
       "bands": [
         0,
@@ -184,12 +169,27 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
         120
       ],
       "unit": "runs",
-      "fact": "England won by 675 runs in Brisbane starting on 30 November 1928, and nearly a century later no side has won a Test by a bigger margin in runs."
+      "fact": "Stokes made 258 off 198 balls at Newlands, going from 200 to 250 in a blur as he and Bairstow set a record sixth-wicket stand of 399 in Tests."
     },
     {
-      "q": "After 211 years as a men-only club, the Marylebone Cricket Club finally voted to admit women as members, clearing the two-thirds majority at the second attempt that year. In which year?",
-      "hint": "An earlier vote in February of the same year won 56% support but fell short.",
-      "answer": 1998,
+      "q": "Sachin Tendulkar holds the record for the most runs in men's ODI World Cup history, built up between 1992 and 2011. How many World Cup runs did he score?",
+      "hint": "He made six World Cup hundreds in 45 matches, and Virat Kohli is still several hundred runs behind.",
+      "answer": 2278,
+      "mode": "pct",
+      "bands": [
+        0.5,
+        2,
+        5,
+        10,
+        20
+      ],
+      "unit": "runs",
+      "fact": "Tendulkar scored 2,278 World Cup runs in 45 matches with six centuries, signing off by lifting the trophy on home soil at the Wankhede in 2011."
+    },
+    {
+      "q": "Ellyse Perry became the youngest player to represent Australia in international cricket when she made her ODI debut against New Zealand in Darwin, aged 16. In which year?",
+      "hint": "Within weeks she also made her debut for Australia's national football team.",
+      "answer": 2007,
       "mode": "abs",
       "bands": [
         0,
@@ -200,52 +200,54 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
       ],
       "unit": "",
       "year": true,
-      "fact": "In September 1998, 69.8% of voting MCC members backed admitting women, ending a men-only membership that dated back to the club's founding in 1787."
+      "fact": "Perry debuted in Darwin on 22 July 2007 aged 16 years and 8 months, and went on to become the first Australian to play at both a Cricket World Cup and a FIFA Women's World Cup."
     },
     {
-      "q": "Rohit Sharma retired from T20 internationals after India won the 2024 T20 World Cup, having become the first man to reach a landmark number of T20I centuries. How many T20I hundreds did he score?",
-      "hint": "His last one was an unbeaten 121 against Afghanistan in Bengaluru in January 2024.",
-      "answer": 5,
-      "mode": "abs",
-      "bands": [
-        0,
-        1,
-        2,
-        3,
-        5
-      ],
-      "unit": "hundreds",
-      "fact": "Rohit's fifth T20I century, 121 not out against Afghanistan in January 2024, made him the first man to five. That game was tied, and so was the first Super Over, before India won the second."
-    },
-    {
-      "q": "Netherlands set the record for the lowest total in women's ODI history against West Indies at Deventer in July 2008. What were they bowled out for?",
-      "hint": "West Indies knocked off the runs for the loss of a single wicket.",
-      "answer": 22,
-      "mode": "abs",
-      "bands": [
-        0,
-        3,
-        6,
-        12,
-        25
-      ],
-      "unit": "runs",
-      "fact": "Netherlands were all out for 22 in 23.4 overs, and West Indies won by nine wickets with 276 balls to spare. It is still the lowest total in a women's ODI."
-    },
-    {
-      "q": "Chris Gayle and Marlon Samuels set the record for the highest partnership in men's ODIs for West Indies against Zimbabwe at Canberra in the 2015 World Cup. How many runs did they add?",
-      "hint": "They came together after the second ball of the innings and were parted only by the last ball.",
-      "answer": 372,
+      "q": "Wally Hammond scored back-to-back double hundreds as England retained the Ashes in Australia in 1928-29, setting a record aggregate for a Test series at the time. How many runs did he score in the series?",
+      "hint": "He averaged a shade over 113, and only Don Bradman has since made more in a Test series.",
+      "answer": 905,
       "mode": "abs",
       "bands": [
         0,
         10,
-        25,
-        50,
-        100
+        30,
+        60,
+        120
       ],
       "unit": "runs",
-      "fact": "Gayle (215, the first World Cup double hundred) and Samuels (133 not out) added 372 for the second wicket. West Indies finished on 372 for 2 and won by 73 runs."
+      "fact": "Hammond made 905 runs at 113.12, including 251 at Sydney and 200 at Melbourne; Bradman's 974 in 1930 is the only higher series aggregate."
+    },
+    {
+      "q": "England won their first global trophy by beating Australia by seven wickets in the 2010 World Twenty20 final at Kensington Oval, Barbados, with Craig Kieswetter making 63. What did Australia make, for 6 wickets, batting first?",
+      "hint": "David Hussey top-scored with 59, and England got home with three overs to spare.",
+      "answer": 147,
+      "mode": "abs",
+      "bands": [
+        0,
+        4,
+        10,
+        20,
+        40
+      ],
+      "unit": "",
+      "suffix": "/6",
+      "fact": "Australia made 147 for 6 and England reached 148 for 3 in 17 overs, Kieswetter and Kevin Pietersen sharing a stand of 111 to clinch the title on 16 May 2010."
+    },
+    {
+      "q": "Ravi Shastri, playing for Bombay against Baroda at the Wankhede Stadium, hit left-arm spinner Tilak Raj for six sixes in an over, only the second time it had happened in first-class cricket. In which year?",
+      "hint": "It came in the same season India won the World Championship of Cricket in Australia, with Shastri named Champion of Champions.",
+      "answer": 1985,
+      "mode": "abs",
+      "bands": [
+        0,
+        2,
+        5,
+        10,
+        20
+      ],
+      "unit": "",
+      "year": true,
+      "fact": "Shastri's six sixes came on 10 January 1985 in a Ranji Trophy match, equalling Garry Sobers' 1968 feat, and he went on to a then-record fastest first-class double hundred."
     }
   ]
 }
@@ -1481,6 +1483,36 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
     "date": "2026-12-25",
     "q": "Chris Gayle and Marlon Samuels set the record for the highest partnership in men's ODIs for West Indies against Zimbabwe at Canberra in the 2015 World Cup. How many runs did they add?",
     "answer": 372
+  },
+  {
+    "date": "2026-12-26",
+    "q": "Ben Stokes hit 11 sixes and put on 399 for the sixth wicket with Jonny Bairstow in the second Test against South Africa at Newlands, Cape Town, in January 2016. How many did Stokes make?",
+    "answer": 258
+  },
+  {
+    "date": "2026-12-26",
+    "q": "Sachin Tendulkar holds the record for the most runs in men's ODI World Cup history, built up between 1992 and 2011. How many World Cup runs did he score?",
+    "answer": 2278
+  },
+  {
+    "date": "2026-12-26",
+    "q": "Ellyse Perry became the youngest player to represent Australia in international cricket when she made her ODI debut against New Zealand in Darwin, aged 16. In which year?",
+    "answer": 2007
+  },
+  {
+    "date": "2026-12-26",
+    "q": "Wally Hammond scored back-to-back double hundreds as England retained the Ashes in Australia in 1928-29, setting a record aggregate for a Test series at the time. How many runs did he score in the series?",
+    "answer": 905
+  },
+  {
+    "date": "2026-12-26",
+    "q": "England won their first global trophy by beating Australia by seven wickets in the 2010 World Twenty20 final at Kensington Oval, Barbados, with Craig Kieswetter making 63. What did Australia make, for 6 wickets, batting first?",
+    "answer": 147
+  },
+  {
+    "date": "2026-12-26",
+    "q": "Ravi Shastri, playing for Bombay against Baroda at the Wankhede Stadium, hit left-arm spinner Tilak Raj for six sixes in an over, only the second time it had happened in first-class cricket. In which year?",
+    "answer": 1985
   }
 ]
 </script>

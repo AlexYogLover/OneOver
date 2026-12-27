@@ -153,13 +153,28 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
 <!-- DAILY OVER DATA: the nightly task replaces the JSON in these two blocks only. -->
 <script type="application/json" id="over-data">
 {
-  "date": "2026-12-26",
-  "over": 42,
+  "date": "2026-12-27",
+  "over": 43,
   "balls": [
     {
-      "q": "Ben Stokes hit 11 sixes and put on 399 for the sixth wicket with Jonny Bairstow in the second Test against South Africa at Newlands, Cape Town, in January 2016. How many did Stokes make?",
-      "hint": "He reached 250 in just 196 balls, the fastest Test 250 on record.",
-      "answer": 258,
+      "q": "Australia beat India in Ahmedabad in November 2023 to win the men's ODI World Cup yet again. As of December 2026, how many men's ODI World Cup titles have Australia won in total?",
+      "hint": "Their first came at Eden Gardens in 1987, and they won three in a row from 1999.",
+      "answer": 6,
+      "mode": "abs",
+      "bands": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unit": "titles",
+      "fact": "Australia have won six men's World Cups: 1987, 1999, 2003, 2007, 2015 and 2023, comfortably more than any other side; India and West Indies have two each."
+    },
+    {
+      "q": "Following on 274 behind, VVS Laxman batted all of the fourth day with Rahul Dravid to turn the Kolkata Test against Steve Waugh's Australia in March 2001. How many did Laxman make?",
+      "hint": "He and Dravid (180) put on 376 for the fifth wicket, and it was then the highest Test score by an Indian.",
+      "answer": 281,
       "mode": "abs",
       "bands": [
         0,
@@ -169,12 +184,43 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
         120
       ],
       "unit": "runs",
-      "fact": "Stokes made 258 off 198 balls at Newlands, going from 200 to 250 in a blur as he and Bairstow set a record sixth-wicket stand of 399 in Tests."
+      "fact": "Laxman's 281 at Eden Gardens set up one of the great comebacks: India won by 171 runs after following on, ending Australia's run of 16 straight Test wins."
     },
     {
-      "q": "Sachin Tendulkar holds the record for the most runs in men's ODI World Cup history, built up between 1992 and 2011. How many World Cup runs did he score?",
-      "hint": "He made six World Cup hundreds in 45 matches, and Virat Kohli is still several hundred runs behind.",
-      "answer": 2278,
+      "q": "Hampshire played Sussex at the Rose Bowl in the opening match of England's new domestic Twenty20 Cup, which Surrey went on to win and which is seen as the birth of professional T20 cricket. In which year?",
+      "hint": "It came two years before the first men's T20 International.",
+      "answer": 2003,
+      "mode": "abs",
+      "bands": [
+        0,
+        2,
+        5,
+        10,
+        20
+      ],
+      "unit": "",
+      "year": true,
+      "fact": "The first Twenty20 Cup ran from 13 June to 19 July 2003, devised by the ECB to draw new crowds; it became today's T20 Blast and kick-started the format worldwide."
+    },
+    {
+      "q": "Wilfred Rhodes took 7 for 17 as Australia were skittled at Edgbaston in the first Test of the 1902 Ashes, still their lowest total in Test cricket. What did they make?",
+      "hint": "It is lower than England's 45 at Sydney in 1887, but higher than New Zealand's world-record 26.",
+      "answer": 36,
+      "mode": "abs",
+      "bands": [
+        0,
+        2,
+        5,
+        10,
+        20
+      ],
+      "unit": "runs",
+      "fact": "Australia were bowled out for 36 at Edgbaston in 1902, Rhodes taking 7 for 17 and George Hirst 3 for 15; rain saved them from defeat, and it remains Australia's lowest Test total."
+    },
+    {
+      "q": "Mohammad Yousuf hit nine Test hundreds in 2006 to break Viv Richards' 30-year-old record for the most Test runs in a calendar year. How many Test runs did he score that year?",
+      "hint": "Richards had made 1,710 in 1976, and Yousuf beat it by a comfortable margin in only 11 Tests.",
+      "answer": 1788,
       "mode": "pct",
       "bands": [
         0.5,
@@ -184,70 +230,22 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
         20
       ],
       "unit": "runs",
-      "fact": "Tendulkar scored 2,278 World Cup runs in 45 matches with six centuries, signing off by lifting the trophy on home soil at the Wankhede in 2011."
+      "fact": "Yousuf scored 1,788 runs in 11 Tests in 2006, with nine centuries, overtaking Richards' 1,710 from 1976. It is still the record for a calendar year."
     },
     {
-      "q": "Ellyse Perry became the youngest player to represent Australia in international cricket when she made her ODI debut against New Zealand in Darwin, aged 16. In which year?",
-      "hint": "Within weeks she also made her debut for Australia's national football team.",
-      "answer": 2007,
-      "mode": "abs",
+      "q": "England opener Jan Brittin, who played from 1979 to 1998, holds the record for the most runs in women's Test cricket. How many Test runs did she score?",
+      "hint": "She made five Test hundreds in her 27 Tests, and nobody has yet reached 2,000.",
+      "answer": 1935,
+      "mode": "pct",
       "bands": [
-        0,
+        0.5,
         2,
         5,
         10,
         20
-      ],
-      "unit": "",
-      "year": true,
-      "fact": "Perry debuted in Darwin on 22 July 2007 aged 16 years and 8 months, and went on to become the first Australian to play at both a Cricket World Cup and a FIFA Women's World Cup."
-    },
-    {
-      "q": "Wally Hammond scored back-to-back double hundreds as England retained the Ashes in Australia in 1928-29, setting a record aggregate for a Test series at the time. How many runs did he score in the series?",
-      "hint": "He averaged a shade over 113, and only Don Bradman has since made more in a Test series.",
-      "answer": 905,
-      "mode": "abs",
-      "bands": [
-        0,
-        10,
-        30,
-        60,
-        120
       ],
       "unit": "runs",
-      "fact": "Hammond made 905 runs at 113.12, including 251 at Sydney and 200 at Melbourne; Bradman's 974 in 1930 is the only higher series aggregate."
-    },
-    {
-      "q": "England won their first global trophy by beating Australia by seven wickets in the 2010 World Twenty20 final at Kensington Oval, Barbados, with Craig Kieswetter making 63. What did Australia make, for 6 wickets, batting first?",
-      "hint": "David Hussey top-scored with 59, and England got home with three overs to spare.",
-      "answer": 147,
-      "mode": "abs",
-      "bands": [
-        0,
-        4,
-        10,
-        20,
-        40
-      ],
-      "unit": "",
-      "suffix": "/6",
-      "fact": "Australia made 147 for 6 and England reached 148 for 3 in 17 overs, Kieswetter and Kevin Pietersen sharing a stand of 111 to clinch the title on 16 May 2010."
-    },
-    {
-      "q": "Ravi Shastri, playing for Bombay against Baroda at the Wankhede Stadium, hit left-arm spinner Tilak Raj for six sixes in an over, only the second time it had happened in first-class cricket. In which year?",
-      "hint": "It came in the same season India won the World Championship of Cricket in Australia, with Shastri named Champion of Champions.",
-      "answer": 1985,
-      "mode": "abs",
-      "bands": [
-        0,
-        2,
-        5,
-        10,
-        20
-      ],
-      "unit": "",
-      "year": true,
-      "fact": "Shastri's six sixes came on 10 January 1985 in a Ranji Trophy match, equalling Garry Sobers' 1968 feat, and he went on to a then-record fastest first-class double hundred."
+      "fact": "Brittin scored 1,935 runs in 27 Tests with five centuries. Women play so few Tests now that her record has stood for more than a quarter of a century."
     }
   ]
 }
@@ -1513,6 +1511,36 @@ summary{cursor:pointer;font-size:.8rem;letter-spacing:.14em;text-transform:upper
     "date": "2026-12-26",
     "q": "Ravi Shastri, playing for Bombay against Baroda at the Wankhede Stadium, hit left-arm spinner Tilak Raj for six sixes in an over, only the second time it had happened in first-class cricket. In which year?",
     "answer": 1985
+  },
+  {
+    "date": "2026-12-27",
+    "q": "Australia beat India in Ahmedabad in November 2023 to win the men's ODI World Cup yet again. As of December 2026, how many men's ODI World Cup titles have Australia won in total?",
+    "answer": 6
+  },
+  {
+    "date": "2026-12-27",
+    "q": "Following on 274 behind, VVS Laxman batted all of the fourth day with Rahul Dravid to turn the Kolkata Test against Steve Waugh's Australia in March 2001. How many did Laxman make?",
+    "answer": 281
+  },
+  {
+    "date": "2026-12-27",
+    "q": "Hampshire played Sussex at the Rose Bowl in the opening match of England's new domestic Twenty20 Cup, which Surrey went on to win and which is seen as the birth of professional T20 cricket. In which year?",
+    "answer": 2003
+  },
+  {
+    "date": "2026-12-27",
+    "q": "Wilfred Rhodes took 7 for 17 as Australia were skittled at Edgbaston in the first Test of the 1902 Ashes, still their lowest total in Test cricket. What did they make?",
+    "answer": 36
+  },
+  {
+    "date": "2026-12-27",
+    "q": "Mohammad Yousuf hit nine Test hundreds in 2006 to break Viv Richards' 30-year-old record for the most Test runs in a calendar year. How many Test runs did he score that year?",
+    "answer": 1788
+  },
+  {
+    "date": "2026-12-27",
+    "q": "England opener Jan Brittin, who played from 1979 to 1998, holds the record for the most runs in women's Test cricket. How many Test runs did she score?",
+    "answer": 1935
   }
 ]
 </script>
